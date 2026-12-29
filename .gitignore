@@ -1,5 +1,4 @@
-﻿# File tam / he thong
-.DS_Store
+﻿.DS_Store
 Thumbs.db
 *.log
 node_modules/
