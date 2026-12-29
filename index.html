@@ -3,17 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Git Boss - Lien he</title>
+  <title>Code-Star | Trang chủ</title>
+  <!-- Có thể dùng CSS thuần (style.css) hoặc Tailwind CSS tùy dự án -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Trang chu</h1>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Code-Star</a>
+
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#courses">Khóa học</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main>
-    <section id="contact">
-  <h2>Lien he</h2>
-  <p>Email: hungbeu292005@gmail.com</p>
-</section>
+
+  <main id="top" class="site-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Lộ trình học Web từ nền tảng đến Fullstack</h1>
+        <p>Xây dựng cấu trúc vững chắc, giao diện responsive và quy trình làm việc nhóm rõ ràng.</p>
+        <a href="#courses" class="btn btn-primary">Xem danh sách khóa học</a>
+      </div>
+    </section>
+
+    <section id="courses" class="courses-section" aria-labelledby="courses-title">
+      <div class="container">
+        <h2 id="courses-title">Danh sách khóa học</h2>
+
+        <div class="course-grid">
+          <article class="course-card">
+            <h3>HTML &amp; CSS nền tảng</h3>
+            <p>Semantic HTML, Box Model, Flexbox, Grid và responsive mobile-first.</p>
+          </article>
+
+          <article class="course-card">
+            <h3>Git &amp; GitHub Flow</h3>
+            <p>Quản lý nhánh, rebase/merge, xử lý conflict và Pull Request chuẩn team.</p>
+          </article>
+
+          <article class="course-card">
+            <h3>JavaScript &amp; Tailwind</h3>
+            <p>Thao tác DOM, xử lý sự kiện và dựng giao diện nhanh bằng utility class.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <aside class="tips-section" aria-labelledby="tips-title">
+      <div class="container">
+        <h2 id="tips-title">Ghi chú nhanh</h2>
+        <p>Dùng <code>class</code> để style, giữ <code>id</code> cho anchor, <code>label for</code> và JS.</p>
+      </div>
+    </aside>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Đăng ký tư vấn</h2>
+
+        <form id="contact-form" class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="full-name">Họ và tên</label>
+            <input id="full-name" name="fullName" class="form-input" type="text" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" class="form-input" type="email" required>
+          </div>
+
+          <button id="submit-btn" type="submit" class="btn btn-primary">Gửi đăng ký</button>
+        </form>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Code-Star. Mọi quyền được bảo lưu.</p>
+    </div>
+  </footer>
+
+
 </body>
 </html>
